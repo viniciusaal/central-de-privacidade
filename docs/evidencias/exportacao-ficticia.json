@@ -1,0 +1,19 @@
+{
+  "fonte": "Atendimentos fictícios",
+  "tecnica": "Agregação",
+  "finalidade": "Referência fictícia purpose",
+  "linhas": [
+    {
+      "grupo": "Presencial",
+      "total": 4
+    },
+    {
+      "grupo": "Telefônico",
+      "total": 4
+    },
+    {
+      "grupo": "Digital intermediado",
+      "total": 4
+    }
+  ]
+}

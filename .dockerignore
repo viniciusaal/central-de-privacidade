@@ -1,0 +1,10 @@
+node_modules
+dist
+dados
+.env
+*.pem
+*.sqlite*
+docs/evidencias
+certs/
+
+dados-apresentacao/

@@ -1,0 +1,201 @@
+TAP version 13
+# (node:1091) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Fluxos acadêmicos — API, banco e controle de acesso
+    # Subtest: QA-03–08 · cadastro, sessão, credenciais e permissões
+    ok 1 - QA-03–08 · cadastro, sessão, credenciais e permissões
+      ---
+      duration_ms: 280.241114
+      type: 'test'
+      ...
+    # Subtest: Cadastro livre abre sessão Consulta e bloqueia escalada de privilégios
+    ok 2 - Cadastro livre abre sessão Consulta e bloqueia escalada de privilégios
+      ---
+      duration_ms: 383.129762
+      type: 'test'
+      ...
+    # Subtest: QA-11–13/18 · RoPA, repetição segura, edição concorrente e paginação
+    ok 3 - QA-11–13/18 · RoPA, repetição segura, edição concorrente e paginação
+      ---
+      duration_ms: 94.403653
+      type: 'test'
+      ...
+    # Subtest: QA-14–16 · consentimento, histórico, conferência e revogação
+    ok 4 - QA-14–16 · consentimento, histórico, conferência e revogação
+      ---
+      duration_ms: 12.191068
+      type: 'test'
+      ...
+    # Subtest: QA-19–22 · três canais, legitimidade e resposta registrada
+    ok 5 - QA-19–22 · três canais, legitimidade e resposta registrada
+      ---
+      duration_ms: 19.789848
+      type: 'test'
+      ...
+    # Subtest: QA-23–25 · incidente, medidas cumulativas e decisão interna
+    ok 6 - QA-23–25 · incidente, medidas cumulativas e decisão interna
+      ---
+      duration_ms: 11.534017
+      type: 'test'
+      ...
+    # Subtest: QA-26–29 · duas técnicas, fonte permitida e exportação revisada
+    ok 7 - QA-26–29 · duas técnicas, fonte permitida e exportação revisada
+      ---
+      duration_ms: 35.644681
+      type: 'test'
+      ...
+    # Subtest: Painel usa etapas reais e não inclui módulos restritos no perfil Consulta
+    ok 8 - Painel usa etapas reais e não inclui módulos restritos no perfil Consulta
+      ---
+      duration_ms: 4.592087
+      type: 'test'
+      ...
+    # Subtest: QA-17 · mudança imediata de perfil e proteção do administrador
+    ok 9 - QA-17 · mudança imediata de perfil e proteção do administrador
+      ---
+      duration_ms: 9.203323
+      type: 'test'
+      ...
+    # Subtest: QA-30 · falha induzida na auditoria reverte entidade e histórico
+    ok 10 - QA-30 · falha induzida na auditoria reverte entidade e histórico
+      ---
+      duration_ms: 4.279485
+      type: 'test'
+      ...
+    # Subtest: Contratos HTTP · validação, origem, limites e imutabilidade
+    ok 11 - Contratos HTTP · validação, origem, limites e imutabilidade
+      ---
+      duration_ms: 5.391348
+      type: 'test'
+      ...
+    # Subtest: QA-07/09 · expiração, recuperação de uso único e logout
+    ok 12 - QA-07/09 · expiração, recuperação de uso único e logout
+      ---
+      duration_ms: 85.919553
+      type: 'test'
+      ...
+    # Subtest: QA-11/36/38 · reinício completo, conteúdo cifrado e rota privada
+    ok 13 - QA-11/36/38 · reinício completo, conteúdo cifrado e rota privada
+      ---
+      duration_ms: 52.317702
+      type: 'test'
+      ...
+    1..13
+ok 1 - Fluxos acadêmicos — API, banco e controle de acesso
+  ---
+  duration_ms: 1088.665721
+  type: 'test'
+  ...
+# (node:1092) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Apresentação · inicialização isolada mantém credenciais, banco e papéis legítimos
+ok 2 - Apresentação · inicialização isolada mantém credenciais, banco e papéis legítimos
+  ---
+  duration_ms: 630.532708
+  type: 'test'
+  ...
+# Subtest: Apresentação · cadeados orientam troca de conta sem abrir a API
+ok 3 - Apresentação · cadeados orientam troca de conta sem abrir a API
+  ---
+  duration_ms: 0.831508
+  type: 'test'
+  ...
+# (node:1093) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Chaves externas preservam leitura e identificação entre instalações efêmeras
+ok 4 - Chaves externas preservam leitura e identificação entre instalações efêmeras
+  ---
+  duration_ms: 5.040629
+  type: 'test'
+  ...
+# (node:1124) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Interface e API · 18 superfícies, cinco jornadas e falha de conexão
+ok 5 - Interface e API · 18 superfícies, cinco jornadas e falha de conexão
+  ---
+  duration_ms: 532.629179
+  type: 'test'
+  ...
+# Subtest: PM02 · primeiro uso inicia no tema claro e restaura somente preferência visual
+ok 6 - PM02 · primeiro uso inicia no tema claro e restaura somente preferência visual
+  ---
+  duration_ms: 2.913676
+  type: 'test'
+  ...
+# Subtest: PM02 · nome do produto nas entradas na interface funcional
+ok 7 - PM02 · nome do produto nas entradas na interface funcional
+  ---
+  duration_ms: 0.403817
+  type: 'test'
+  ...
+# Subtest: PM02 · CSS define o canvas e mantém o menu móvel oculto quando fechado
+ok 8 - PM02 · CSS define o canvas e mantém o menu móvel oculto quando fechado
+  ---
+  duration_ms: 0.539688
+  type: 'test'
+  ...
+# Subtest: PM02 · perfis de consulta e administrador mantêm autorização do schema
+ok 9 - PM02 · perfis de consulta e administrador mantêm autorização do schema
+  ---
+  duration_ms: 0.221998
+  type: 'test'
+  ...
+# Subtest: PM03 · um seletor de tema na sidebar e nenhum footer residual
+ok 10 - PM03 · um seletor de tema na sidebar e nenhum footer residual
+  ---
+  duration_ms: 0.892639
+  type: 'test'
+  ...
+# Subtest: PM03 · acesso do apresentador exige papel admin real, cadastro público nasce ativo
+ok 11 - PM03 · acesso do apresentador exige papel admin real, cadastro público nasce ativo
+  ---
+  duration_ms: 0.456334
+  type: 'test'
+  ...
+# Subtest: PM03 · tema claro inicial e temas não alteram backend
+ok 12 - PM03 · tema claro inicial e temas não alteram backend
+  ---
+  duration_ms: 0.543343
+  type: 'test'
+  ...
+# Subtest: PM03 · cinco módulos e botões de criação permanecem ligados à autorização
+ok 13 - PM03 · cinco módulos e botões de criação permanecem ligados à autorização
+  ---
+  duration_ms: 0.907521
+  type: 'test'
+  ...
+# Subtest: QA-35/36 · TLS com certificado local, cookie seguro e logs mínimos
+ok 14 - QA-35/36 · TLS com certificado local, cookie seguro e logs mínimos
+  ---
+  duration_ms: 396.774919
+  type: 'test'
+  ...
+# (node:1203) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Central de Privacidade · ícones SVG inteiramente locais e restritos a nomes conhecidos
+ok 15 - Central de Privacidade · ícones SVG inteiramente locais e restritos a nomes conhecidos
+  ---
+  duration_ms: 0.874662
+  type: 'test'
+  ...
+# Subtest: Central de Privacidade · tokens, telas responsivas e redução de movimento documentados no CSS
+ok 16 - Central de Privacidade · tokens, telas responsivas e redução de movimento documentados no CSS
+  ---
+  duration_ms: 0.401133
+  type: 'test'
+  ...
+# Subtest: Central de Privacidade · recursos estáticos permitidos sem liberar caminhos do servidor
+ok 17 - Central de Privacidade · recursos estáticos permitidos sem liberar caminhos do servidor
+  ---
+  duration_ms: 99.810429
+  type: 'test'
+  ...
+1..17
+# tests 30
+# suites 0
+# pass 30
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 4949.633517

@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS preferences (actor TEXT PRIMARY KEY REFERENCES users(id), settings TEXT NOT NULL);
